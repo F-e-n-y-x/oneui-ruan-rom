@@ -3,6 +3,7 @@
 <img src="assets/banner.png" alt="One UI 8.5 for Redmi Pad Pro 5G" width="100%">
 
 **[⬇️ Download the full ROM on SourceForge](https://sourceforge.net/projects/oneui-port-redmi-pad-pro-5g/files/)**
+**[⬇️ Download the full ROM on GDrive](https://drive.google.com/file/d/1In1mrA5ulLOvWY5sVm2D4oRMM21Q1NBv/view?usp=sharing)**
 
 # One UI 8.5 for Redmi Pad Pro 5G
 
