@@ -1,158 +1,189 @@
-<div align="center">
+<img src="assets/banner.png" alt="One UI 8.5 on the Redmi Pad Pro 5G: home screen and quick panel. Ready for daily use, fixes arrive in Settings." width="100%">
 
-<img src="assets/banner.png" alt="One UI 8.5 for Redmi Pad Pro 5G" width="100%">
+# One UI 8.5 for the Redmi Pad Pro 5G
 
-**[⬇️ Download the full ROM on SourceForge](https://sourceforge.net/projects/oneui-port-redmi-pad-pro-5g/files/)**
-**[⬇️ Download the full ROM on GDrive](https://drive.google.com/file/d/1In1mrA5ulLOvWY5sVm2D4oRMM21Q1NBv/view?usp=sharing)**
+Samsung's One UI 8.5 (Android 16) from the Galaxy Tab S9 5G, running on the Redmi Pad Pro 5G and POCO Pad 5G. SIM, 5G and calls
+work, the tablet joins your other Galaxy devices, and it comes rooted.
 
-# One UI 8.5 for Redmi Pad Pro 5G
+**[Download the ROM (5.5 GB zip)](https://sourceforge.net/projects/oneui-port-redmi-pad-pro-5g/files/OneUI8.5-ruan-v2.5-b40-20261110.zip/download)** or [from Google Drive](https://drive.google.com/file/d/1In1mrA5ulLOvWY5sVm2D4oRMM21Q1NBv/view?usp=sharing),
+or [install it with the script](#install). Current version: **v2.5-b40**, 10 November 2026, the final full build.
 
-**Samsung One UI 8.5 (Android 16) for the Redmi Pad Pro 5G / POCO Pad 5G (`ruan`): flashable fastboot ROM**
+## Before you start
 
-Galaxy Tab S9 5G system · stock HyperOS vendor · Magisk root · **v2.5-b40-20261110**
-
-**[What works](#what-works)** · **[Screenshots](#screenshots)** · **[Install](#install)** · **[Update](#update-keeps-data)** · **[Ruan Fixes](#ruan-fixes)** · **[Troubleshooting](#troubleshooting)**
-
-</div>
-
----
+| Check | What to know |
+|---|---|
+| **Right tablet?** | Only the **5G** model, codename `ruan`. The Wi-Fi model (`dizi`) is not supported, and the installer stops if it finds one. |
+| **Bootloader** | Must be unlocked already. Never lock it again while this ROM is installed: the tablet may not start. |
+| **Your data** | The first install erases everything. Updates keep it. |
+| **Banking apps** | May refuse to run. The tablet is rooted and unlocked, and face unlock does not count as secure. |
+| **Cameras** | Work in other camera apps. Samsung's own Camera app is not included. |
 
 ## What works
 
-<table>
-<tr><th>✅ Works</th><th>⚠️ Doesn't work / limited</th></tr>
-<tr><td valign="top">
-
-- SIM, 4G/5G data, dual SIM
-- **Calls on VoLTE and Wi-Fi calling** (Wi-Fi calling on by default), SMS in and out; VoNR switch. Calls play on the
-  speaker (the tablet has no earpiece, so there is no speaker button)
-- Wi-Fi (fast roaming), hotspot 2.4 / 5 GHz
-- Bluetooth audio with headset battery in the status bar
-- Speakers, mic, **Dolby Atmos** app
-- 120 Hz while touching, 60 Hz idle; **33 W fast charging** (Xiaomi 33 W PPS charger: "Super fast charging", other PD
-  chargers: "Fast charging")
-- Samsung account, Galaxy Store, **Quick Share** to and from Galaxy devices
-- **Storage share** and **Second screen** with a Galaxy phone / PC
-- Theme Center, Good Lock, Routines, Edge panels
-- **Face unlock** (front camera) with a guided multi-angle scan and live preview
-- **Classic DeX** on the tablet screen, next to Modern DeX in the quick panel
-- Double tap to wake, Eye comfort shield, Wallpaper and style
-- Bluetooth AAC; LDAC and aptX encoders included
-- **Root** (Magisk 31.1; the app installs itself, root is ready after the first restart)
-- **USB debugging on from the first boot** (also during setup); switches for it and for root over ADB in Ruan Fixes
-- **Ruan Fixes** (Settings): signed fix packs and optional add-ons, update notifications, history
-- **Samsung Flow** and **Android Auto** (USB) as Ruan Fixes add-ons
-
-</td><td valign="top">
-
-- Samsung Camera and S Pen (removed: need Samsung hardware). The cameras work in other camera apps
-- Face unlock is camera-only (weak: not for banking apps)
-- Bixby, Samsung Pass, Secure Folder, Knox
-- Hands-free "Hey Google" is off with the Android Auto add-on (it crashed the audio chip); the mic button works
-- Protected video on Second screen
-- Contacts stored on the SIM card are not shown
-
-</td></tr>
-</table>
+| | Works | Does not |
+|---|---|---|
+| **Phone** | Dual SIM, 4G and 5G data, SMS, calls over VoLTE and Wi-Fi | Contacts saved on the SIM card. There is no earpiece, so calls use the speaker |
+| **Wireless** | Wi-Fi, 2.4 and 5 GHz hotspot, Bluetooth audio (AAC, LDAC, aptX) with the headset's battery in the status bar | |
+| **Screen and sound** | 120 Hz while you touch and 60 Hz at rest, speakers, microphone, Dolby Atmos app, double tap to wake | One UI's own Dolby switch does nothing; use the Dolby Atmos app |
+| **Charging** | 33 W with Xiaomi's PPS charger, fast charging with other USB PD chargers | |
+| **With other Galaxy devices** | Samsung account, Quick Share, Storage share, Second screen, Samsung Flow (add-on) | Protected video on Second screen stays black |
+| **Samsung features** | Classic and Modern DeX, Good Lock, Theme Center, Routines, Edge panels | Bixby, Samsung Pass, Secure Folder, Knox, S Pen: they need Samsung hardware |
+| **Unlocking** | PIN, pattern, face unlock with the front camera | Face unlock is the weak kind: fine for the lock screen, not for payments |
+| **Extras** | Root with Magisk 31.1, USB debugging from the first start, Android Auto over USB (add-on) | Hands-free "Hey Google" is off while the Android Auto add-on is installed; the mic button works |
 
 ## Screenshots
 
-<div align="center">
 <table>
-<tr><td align="center"><img src="assets/ui/home.jpg" width="260" alt="Home screen"><br><sub>Home screen</sub></td><td align="center"><img src="assets/ui/quick-panel.jpg" width="260" alt="Quick panel"><br><sub>Quick panel</sub></td><td align="center"><img src="assets/ui/settings.jpg" width="260" alt="Settings: Wi-Fi Calling on"><br><sub>Settings: Wi-Fi Calling on</sub></td></tr>
-<tr><td align="center"><img src="assets/ui/sound.jpg" width="260" alt="Sound"><br><sub>Sound</sub></td><td align="center"><img src="assets/ui/dolby.jpg" width="260" alt="Dolby Atmos"><br><sub>Dolby Atmos</sub></td><td align="center"><img src="assets/ui/about.jpg" width="260" alt="About: shows as Galaxy Tab S9 5G"><br><sub>About: shows as Galaxy Tab S9 5G</sub></td></tr>
-<tr><td align="center"><img src="assets/ui/classic-dex.jpg" width="400" alt="Classic DeX"><br><sub>Classic DeX on the tablet screen (tile next to Modern DeX)</sub></td><td align="center" colspan="2"><img src="assets/ui/quick-panel-dex.jpg" width="400" alt="Quick panel with Modern DeX and Classic DeX"><br><sub>Quick panel: Modern DeX and Classic DeX</sub></td></tr>
-<tr><td align="center" colspan="3"><img src="assets/ui/second-screen-dex.jpg" width="800" alt="Second screen: Galaxy S25 Ultra DeX on the tablet"><br><sub>Second screen: a Galaxy S25 Ultra's wireless DeX desktop on the tablet</sub></td></tr>
+<tr>
+<td width="33%"><img src="assets/ui/home.jpg" alt="Home screen"></td>
+<td width="33%"><img src="assets/ui/quick-panel.jpg" alt="Quick panel"></td>
+<td width="33%"><img src="assets/ui/settings.jpg" alt="Settings with Wi-Fi Calling on"></td>
+</tr>
+<tr>
+<td>Home screen</td>
+<td>Quick panel</td>
+<td>Settings, with Wi-Fi Calling on</td>
+</tr>
 </table>
-<sub>Phone number, IMEI and serial number blurred.</sub>
-</div>
+
+<img src="assets/ui/second-screen-dex.jpg" alt="A Galaxy S25 Ultra's DeX desktop shown on the tablet" width="100%">
+
+*Second screen: a Galaxy S25 Ultra's DeX desktop, sent to the tablet without a cable.*
+
+<details>
+<summary>More screenshots: Classic DeX, sound, Dolby, About tablet</summary>
+<br>
+<table>
+<tr>
+<td width="50%"><img src="assets/ui/classic-dex.jpg" alt="Classic DeX on the tablet"></td>
+<td width="50%"><img src="assets/ui/quick-panel-dex.jpg" alt="Quick panel with Modern DeX and Classic DeX tiles"></td>
+</tr>
+<tr>
+<td>Classic DeX on the tablet's own screen</td>
+<td>Both DeX modes in the quick panel</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="33%"><img src="assets/ui/sound.jpg" alt="Sound settings"></td>
+<td width="33%"><img src="assets/ui/dolby.jpg" alt="Dolby Atmos app"></td>
+<td width="33%"><img src="assets/ui/about.jpg" alt="About tablet, shown as a Galaxy Tab S9 5G"></td>
+</tr>
+<tr>
+<td>Sound</td>
+<td>Dolby Atmos app</td>
+<td>The tablet reports itself as a Tab S9 5G</td>
+</tr>
+</table>
+
+Phone number, IMEI and serial number are blurred.
+</details>
 
 ## Install
 
+You need a PC, a USB-C data cable, more than 50% battery and about 13 GB of free disk space.
+
+- **Windows:** the Xiaomi or Google USB driver, and [7-Zip](https://www.7-zip.org).
+- **Linux or macOS:** `fastboot` from Android platform-tools, and `7z` (package `p7zip` or `7zip`; Homebrew: `sevenzip`).
+
 > [!WARNING]
-> Needs an **unlocked bootloader**. The first install **erases all data**: back up first.
-> **Never re-lock the bootloader** on this ROM.
+> This erases the tablet. Copy off anything you want to keep first.
 
-**You need:** the tablet with an unlocked bootloader and the battery above 50%, a USB-C data cable, a PC with about
-13 GB free, and [7-Zip](https://www.7-zip.org). Windows: Xiaomi or Google USB driver. Linux / macOS: Android
-platform-tools (`fastboot`) in PATH, and `7z` (p7zip / 7zip package; Homebrew `sevenzip`).
+1. **Get the installer.** Clone this repository, or choose **Code > Download ZIP** and unzip it.
+   ```sh
+   git clone https://github.com/F-e-n-y-x/oneui-ruan-rom
+   ```
+2. **Start fastboot.** Turn the tablet off, then hold **Volume Down + Power** until it shows **FASTBOOT**. Plug it into the PC.
+3. **Run the installer:** `install.bat` on Windows, `./install.sh` on Linux or macOS. It downloads the ROM (about 5 GB), checks it and
+   asks you to type `YES`. If the download stops, run it again and it continues.
+4. **Leave it plugged in.** Flashing takes about 6 minutes. One step can sit without any progress for up to 15 minutes; that is normal.
+5. **Wait for the first start,** up to 10 minutes. Set the tablet up, then **restart it once**. Root works after that restart.
 
-1. Get this repository: `git clone https://github.com/F-e-n-y-x/oneui-ruan-rom` (or **Code > Download ZIP** and unzip it).
-2. Power off the tablet, then hold **Volume Down + Power** until **FASTBOOT** shows. Connect it to the PC.
-3. In the repository folder, run **`install.bat`** (Windows) or **`./install.sh`** (Linux / macOS). It downloads the
-   release named in `release.txt` (about 5 GB; an interrupted download resumes when you run it again), checks its
-   SHA-256, unpacks it into `download/` and starts the flasher. Type `YES` when asked.
-   After `super` is written, the next step shows no progress for up to 15 minutes: that is normal, do not unplug.
-4. The tablet reboots by itself. The first boot takes up to 10 minutes; about 2 minutes later apps are optimised in the background.
-5. After setup, restart once: root (Magisk) is ready after that restart. The Magisk app is already installed.
+<details>
+<summary>Install from a single downloaded file instead, without Git</summary>
+<br>
 
-Prefer one file? Download the full ROM as a single zip from
-**[SourceForge](https://sourceforge.net/projects/oneui-port-redmi-pad-pro-5g/files/OneUI8.5-ruan-v2.5-b40-20261110.zip/download)**
-(5.5 GB, SHA-256 `d04101de3848242317f9c7ef0c0c48c85cb535ec7ddbc1cfe9a14f6b35b3761c`), extract it and run
-`install.bat` / `./install.sh` inside the extracted folder. No git needed.
+Download the zip from [SourceForge](https://sourceforge.net/projects/oneui-port-redmi-pad-pro-5g/files/OneUI8.5-ruan-v2.5-b40-20261110.zip/download)
+or the [Google Drive mirror](https://drive.google.com/file/d/1In1mrA5ulLOvWY5sVm2D4oRMM21Q1NBv/view?usp=sharing), extract it, and run
+`install.bat` or `./install.sh` from the extracted folder. Steps 2, 4 and 5 stay the same.
 
-Or get every `OneUI8.5-ruan-*.7z.00N` part of the
-**[latest release](https://github.com/F-e-n-y-x/oneui-ruan-rom/releases/latest)**, open the `.7z.001` file with 7-Zip and
-run `install.bat` / `./install.sh` inside the extracted folder.
+SHA-256 of the zip: `d04101de3848242317f9c7ef0c0c48c85cb535ec7ddbc1cfe9a14f6b35b3761c`
 
-## Update (keeps data)
+The same ROM is also on the [releases page](https://github.com/F-e-n-y-x/oneui-ruan-rom/releases/latest) in `.7z.001`, `.002` … parts.
+Download all of them into one folder and open the `.001` file with 7-Zip.
+</details>
 
-- **v2.5-b40 is the final full build.** Later fixes and add-ons come as packs in Settings > **Ruan Fixes**, no reflash.
-- **From an earlier version (b37 or older), from a PC:** `git pull` (or download the ZIP again), boot to **FASTBOOT** and run
-  **`update.bat`** or **`./update.sh`**: same download and checks as install, but keeps your data.
-- **Only 30 GB of storage?** Builds before b40 left /data at 30 GB. `update` keeps data and so keeps that size: back up
-  and run `install` once to get the full storage (about 103 GB free on the 128 GB model).
+## Update
+
+**Already on b40?** You don't need a PC any more. Open **Settings > Ruan Fixes**; new fixes appear there.
+
+**On an older build?** Run `git pull`, or download this repository again. Start fastboot as above and run `update.bat` or `./update.sh`.
+Your data stays.
+
+> [!NOTE]
+> Builds before b40 gave you only 30 GB of storage, and an update keeps that size. To use the whole disk (about 103 GB free on the
+> 128 GB model), back up and run `install` once.
 
 ## Ruan Fixes
 
-Settings > **Ruan Fixes** checks this repository for signed packs; every pack is tested on a real tablet first.
+Ruan Fixes is a page in Settings that installs small fixes without a PC. Each pack is signed and tested on a real tablet first.
 
-- **Fixes** (installed together with *Download and install*, restart once): Quick Share, Fast charging indicator
-  (Fast / Super fast charging text and a charging bolt that no longer goes missing), Ruan Fixes app updates.
-- **Add-ons** (optional, each has its own Install / Remove):
-  - **Wireless ADB**: adb on port 5555 that stays on after restarts (`adb connect <tablet IP>:5555`)
-  - **Samsung Flow**: hides root from Samsung Flow only, everything else keeps root
-  - **Android Auto**: Android Auto as a system app so it gets the USB permission for the car; get Android Auto from
-    Play Store too
-- On an older build? Install v2.5-b40 first, then use Ruan Fixes.
+**Fixes** install together, followed by one restart:
+- **Quick Share** finds nearby Galaxy devices and sends to them.
+- **Fast charging indicator** shows "Fast" or "Super fast charging", and the charging bolt no longer disappears.
+- **Ruan Fixes** updates itself.
 
-## Troubleshooting
+**Add-ons** are optional, and you can remove each one again:
+- **Android Auto** gets the USB access it needs for your car. Install Android Auto from the Play Store too.
+- **Samsung Flow** opens on this rooted tablet. Root is hidden from Samsung Flow only.
+- **Wireless ADB** keeps `adb` available on port 5555 after restarts. It is meant for a home network you trust.
 
-| Problem | Fix |
+## If something goes wrong
+
+| You see | Do this |
 |---|---|
-| `Missmatching image and device` | This ROM is only for `ruan` (Redmi Pad Pro 5G / POCO Pad 5G). The Wi-Fi model (`dizi`) is not supported. |
-| 7-Zip reports a CRC / data error | One part did not download completely: download that `.7z.00N` part again. |
-| `waiting for any device` | Install the USB driver (Windows), try another cable/port, check `fastboot devices`. |
-| Xiaomi 33 W charger only charges at 18 W | It unlocks 33 W only when plugged in while the tablet is on: unplug and plug it in again. |
-| Stuck on the boot logo for more than 15 min | Run `install` again (erases data). Back to HyperOS: flash the stock HyperOS fastboot ROM with its `flash_all` script. |
+| `Missmatching image and device` | This is not a `ruan` tablet. The ROM will not run on it. |
+| `waiting for any device` | Install the USB driver (Windows), then try another cable or port. `fastboot devices` should list the tablet. |
+| 7-Zip reports a CRC or data error | One part did not download fully. Download that part again. |
+| The 33 W charger only gives 18 W | Unplug it and plug it in again while the tablet is on. |
+| The boot logo stays for more than 15 minutes | Run `install` again. This erases the tablet. |
+| You want HyperOS back | Flash the stock HyperOS fastboot ROM with its `flash_all` script. Leave the bootloader unlocked. |
 
-## Details
+Still stuck? [Open an issue](https://github.com/F-e-n-y-x/oneui-ruan-rom/issues) with your build number and what you did just before.
 
-| | |
+## What is inside
+
+| Part | Version |
 |---|---|
-| Device | Redmi Pad Pro 5G / POCO Pad 5G (`ruan`, 24074RPD2G) |
-| Base system | Galaxy Tab S9 5G SM-X716B, One UI 8.5 (`X716BXXS6EZI2`) |
-| Vendor | Stock HyperOS OS3.0.305.0 (India), unmodified |
-| Kernel | Caramel 5.10, Magisk 31.1 patched in |
+| System | Galaxy Tab S9 5G (SM-X716B), One UI 8.5, `X716BXXS6EZI2` |
+| Hardware support (vendor) | Stock HyperOS OS3.0.305.0 for India, unmodified |
+| Kernel | Caramel 5.10 with Magisk 31.1 |
 | SELinux | Enforcing |
 
-The installer flashes the stock HyperOS OS3.0.305.0 firmware, the One UI `super` image, the kernel and `vbmeta` with
-verification disabled (the bootloader stays unlocked), then reboots. All flashing happens in bootloader fastboot.
+The installer writes the stock HyperOS firmware, the One UI system, the kernel, and a `vbmeta` with verification turned off.
 
-## Source code
+<details>
+<summary>Source code and licences of the open-source parts</summary>
+<br>
 
-Open-source parts of the ROM and where their source is:
-
-| Part | License | Source |
+| Part | Licence | Source |
 |---|---|---|
-| Kernel: Caramel 5.10 | GPL-2.0 | [noble6/kernel_xiaomi_ruan_caramel](https://github.com/noble6/kernel_xiaomi_ruan_caramel) |
-| `md4.ko`, `cifs.ko` (storage share) | GPL-2.0 | Android Common Kernel android12-5.10 @ [`e1a4a0f26`](https://android.googlesource.com/kernel/common/+/e1a4a0f26), `gki_defconfig`, `CONFIG_CIFS=m`, `CONFIG_CRYPTO_MD4=m` |
-| `ksmbd.ko` (SMB server) | GPL-2.0 | [namjaejeon/ksmbd @ `bbe4cb2`](https://github.com/namjaejeon/ksmbd/tree/bbe4cb2), built against the tree above |
+| Caramel 5.10 kernel | GPL-2.0 | [noble6/kernel_xiaomi_ruan_caramel](https://github.com/noble6/kernel_xiaomi_ruan_caramel) |
+| `md4.ko`, `cifs.ko` (Storage share) | GPL-2.0 | Android Common Kernel android12-5.10 at [`e1a4a0f26`](https://android.googlesource.com/kernel/common/+/e1a4a0f26), `gki_defconfig`, `CONFIG_CIFS=m`, `CONFIG_CRYPTO_MD4=m` |
+| `ksmbd.ko` (Storage share server) | GPL-2.0 | [namjaejeon/ksmbd at `bbe4cb2`](https://github.com/namjaejeon/ksmbd/tree/bbe4cb2), built against the tree above |
 | Magisk 31.1 | GPL-3.0 | [topjohnwu/Magisk v31.1](https://github.com/topjohnwu/Magisk/tree/v31.1) |
 
-The install and update scripts in this repository are MIT-licensed ([LICENSE](LICENSE)).
+The install and update scripts in this repository are under the [MIT licence](LICENSE).
+</details>
+
+## Other systems on this tablet
+
+[iPadOS](https://github.com/F-e-n-y-x/UniXNU-Redmi-Pad-Pro-5G/tree/ipados),
+[macOS](https://github.com/F-e-n-y-x/UniXNU-Redmi-Pad-Pro-5G/tree/macos) and
+[Windows 11](https://github.com/F-e-n-y-x/WoA-Redmi-Pad-Pro-5G) also start on the Redmi Pad Pro 5G. Those are experiments; this ROM is the
+one for everyday use.
 
 ## Disclaimer
 
-Unofficial community project, not affiliated with Samsung or Xiaomi. Flashing custom firmware can void your warranty and
-may brick your device: you do this at your own risk. Samsung and Xiaomi software remain the property of their owners.
+An unofficial community project, not connected to Samsung or Xiaomi. Flashing can void your warranty and can brick the tablet; you do it
+at your own risk. Samsung and Xiaomi software remains the property of its owners.
