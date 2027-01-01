@@ -2,6 +2,12 @@
 
 # One UI 8.5 for the Redmi Pad Pro 5G
 
+> [!IMPORTANT]
+> **One UI 9 is out: [F-e-n-y-x/oneui9-ruan-rom](https://github.com/F-e-n-y-x/oneui9-ruan-rom)**
+>
+> New work happens there, and this One UI 8.5 repository is archived. The downloads here and the fixes already in **Settings > Ruan Fixes** stay
+> available, but there will be no new ones. Moving to One UI 9 is a first install and **erases the tablet**, so back up first.
+
 Samsung's One UI 8.5 (Android 16) from the Galaxy Tab S9 5G, running on the Redmi Pad Pro 5G and POCO Pad 5G. SIM, 5G and calls
 work, the tablet joins your other Galaxy devices, and it comes rooted.
 
@@ -149,7 +155,7 @@ Ruan Fixes is a page in Settings that installs small fixes without a PC. Each pa
 | The boot logo stays for more than 15 minutes | Run `install` again. This erases the tablet. |
 | You want HyperOS back | Flash the stock HyperOS fastboot ROM with its `flash_all` script. Leave the bootloader unlocked. |
 
-Still stuck? [Open an issue](https://github.com/F-e-n-y-x/oneui-ruan-rom/issues) with your build number and what you did just before.
+Still stuck? [Open an issue in the One UI 9 repository](https://github.com/F-e-n-y-x/oneui9-ruan-rom/issues), say that you use One UI 8.5, and write down your build number and what you did just before.
 
 ## What is inside
 
