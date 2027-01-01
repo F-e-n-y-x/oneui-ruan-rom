@@ -140,7 +140,7 @@ Download all of them into one folder and open the `.001` file with 7-Zip.
 
 ## Update
 
-**Already on b40?** You don't need a PC any more. Open **Settings > Ruan Fixes**; new fixes appear there.
+**Already on b40?** You don't need a PC any more. Open **Settings > Ruan Fixes** to install the existing fixes.
 
 **On an older build?** Run `git pull`, or download this repository again. Start fastboot as above and run `update.bat` or `./update.sh`.
 Your data stays.
