@@ -1,12 +1,31 @@
+<div align="center">
+
+<a href="https://github.com/F-e-n-y-x/oneui9-ruan-rom"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/F-e-n-y-x/oneui9-ruan-rom/main/assets/header-dark.png"><img src="https://raw.githubusercontent.com/F-e-n-y-x/oneui9-ruan-rom/main/assets/header-light.png" alt="One UI 9 for the Redmi Pad Pro 5G and POCO Pad 5G" width="100%"></picture></a>
+
+<h1>One UI 9 is out</h1>
+
+<h3><a href="https://github.com/F-e-n-y-x/oneui9-ruan-rom">Go to the One UI 9 page and download</a></h3>
+
+</div>
+
+> [!CAUTION]
+> **This One UI 8.5 repository is archived.** It gets no new versions, fixes or replies. Ask for help in the [One UI 9 repository](https://github.com/F-e-n-y-x/oneui9-ruan-rom/issues).
+>
+> Moving to One UI 9 **erases the tablet**, so back up first. Staying on 8.5 is fine: the download and the existing fixes in **Settings > Ruan Fixes** still work.
+
+<br>
+
+---
+
+<p align="center"><b>Old version below: One UI 8.5</b></p>
+
+---
+
+<br>
+
 <img src="assets/banner.png" alt="One UI 8.5 on the Redmi Pad Pro 5G: home screen and quick panel. Ready for daily use, fixes arrive in Settings." width="100%">
 
 # One UI 8.5 for the Redmi Pad Pro 5G
-
-> [!IMPORTANT]
-> **One UI 9 is out: [F-e-n-y-x/oneui9-ruan-rom](https://github.com/F-e-n-y-x/oneui9-ruan-rom)**
->
-> New work happens there, and this One UI 8.5 repository is archived. The downloads here and the fixes already in **Settings > Ruan Fixes** stay
-> available, but there will be no new ones. Moving to One UI 9 is a first install and **erases the tablet**, so back up first.
 
 Samsung's One UI 8.5 (Android 16) from the Galaxy Tab S9 5G, running on the Redmi Pad Pro 5G and POCO Pad 5G. SIM, 5G and calls
 work, the tablet joins your other Galaxy devices, and it comes rooted.
